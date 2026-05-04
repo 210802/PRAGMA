@@ -1,0 +1,21 @@
+business_name,gstin,disbursal_date,loan_amount,monthly_revenue,sector,state,defaulted
+Sharma Kirana Store,,2024-10-15,270000,180000,retail,UP,0
+Mehta Textiles,24AAPFM5678C1ZW,2024-12-01,336000,420000,textiles,GJ,1
+Punjab Agro Suppliers,,2025-02-10,372000,310000,agriculture,PB,0
+Nagpur Freight Co.,27AAPFN3456E1ZY,2024-11-20,504000,560000,logistics,MH,1
+Bengaluru Tech Services,29AAPFB7890F1ZZ,2025-01-05,450000,750000,services,KA,0
+Jaipur Handicrafts,08AAPFJ2345G1ZA,2025-03-15,286000,220000,manufacturing,RJ,0
+Delhi Street Food Chain,,2024-10-01,290000,290000,hospitality,DL,1
+Chennai Auto Parts,33AAPFC1234I1ZC,2025-04-20,336000,480000,manufacturing,TN,0
+Kolkata Cold Storage,19AAPFK5678J1ZD,2025-06-01,340000,340000,logistics,WB,0
+Surat Diamond Polishing,24AAPFS9012K1ZE,2025-02-28,534000,890000,manufacturing,GJ,1
+Lucknow Sweet Shop,,2025-07-10,225000,150000,retail,UP,0
+Hyderabad Pharma Distributor,36AAPFH7890M1ZG,2025-08-15,310000,620000,services,TG,0
+Bhopal Construction Co.,23AAPFB2345N1ZH,2024-11-05,459000,510000,construction,MP,1
+Amritsar Garment Export,03AAPFA6789O1ZI,2024-12-20,312000,390000,textiles,PB,1
+Mumbai Logistics Hub,27AAPFM1234P1ZJ,2025-09-01,392000,980000,logistics,MH,0
+Coimbatore Textile Hub,,2025-01-15,328000,410000,textiles,TN,1
+Jamshedpur Steel Parts,,2024-10-30,512000,480000,manufacturing,JH,1
+Guwahati Tea Exports,,2025-04-01,248000,210000,agriculture,AS,0
+Pune IT Consulting,,2025-06-15,400000,320000,services,MH,0
+Ahmedabad Pharma MFG,,2025-08-01,560000,530000,manufacturing,GJ,0
